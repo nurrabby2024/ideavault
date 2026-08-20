@@ -1,0 +1,11 @@
+{
+  "name": "ideavault",
+  "version": "1.0.0",
+  "description": "A searchable idea vault with quick capture and random revisit.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "MIT"
+}
